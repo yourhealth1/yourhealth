@@ -4,10 +4,34 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Pure Vitality — Honest Natural Wellness Reviews</title>
-<meta name="description" content="Honest, real reviews of natural wellness products — Matcha Extreme, Fat Burn Active, Bulk Extreme, African Mango, Detoxyn, Fast Burn Extreme, ProFlexen and more. Tested, reviewed, shared honestly.">
+<meta name="description" content="Honest, tested reviews of natural wellness supplements: energy, fat burn, muscle, detox, joints, mood and blood sugar. No hype, personal experience only.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="canonical" href="https://yourhealth1.github.io/yourhealth/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#1e3d2f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pure Vitality">
+<meta property="og:title" content="Pure Vitality — Honest Natural Wellness Reviews">
+<meta property="og:description" content="Honest, tested reviews of natural wellness supplements: energy, fat burn, muscle, detox, joints, mood and blood sugar. No hype, personal experience only.">
+<meta property="og:url" content="https://yourhealth1.github.io/yourhealth/">
+<meta property="og:image" content="https://yourhealth1.github.io/yourhealth/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pure Vitality — Honest Natural Wellness Reviews">
+<meta name="twitter:description" content="Honest, tested reviews of natural wellness supplements: energy, fat burn, muscle, detox, joints, mood and blood sugar. No hype, personal experience only.">
+<meta name="twitter:image" content="https://yourhealth1.github.io/yourhealth/og-image.png">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<!-- ===== GA4 SETUP (see UPLOAD-GUIDE.md section 3) =====
+1. Create a GA4 property at https://analytics.google.com and copy the Measurement ID G-XXXXXXXXXX
+2. Uncomment the two lines below and replace G-XXXXXXXXXX (both occurrences)
+3. The tracker above automatically sends an 'affiliate_click' event on every button
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+=========================================================== -->
+
 <style>
   :root{
     --cream:#faf6f0;
@@ -298,6 +322,28 @@
 
   /* ---------- REVEAL ANIMATION ---------- */
   .reveal{transition:opacity .7s ease,transform .7s ease}
+
+/* ==== ADDED: mobile menu, contrast, notes ==== */
+.nav-toggle{display:none;background:none;border:0;cursor:pointer;width:42px;height:42px;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:6px}
+.nav-toggle span{display:block;width:22px;height:2px;background:var(--forest);border-radius:2px;transition:transform .25s,opacity .25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:760px){
+  .nav-toggle{display:flex}
+  .nav-links{position:fixed;top:66px;right:16px;left:16px;display:none;flex-direction:column;gap:2px;background:var(--white);border-radius:16px;padding:12px;box-shadow:var(--shadow-md);border:1px solid rgba(30,61,47,.08);z-index:99}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:11px 14px;border-radius:10px;color:var(--ink)}
+  .nav-cta{padding:8px 14px;font-size:.8rem}
+}
+.affiliate-note{font-size:.78rem;color:var(--ink-soft);margin:0 0 14px;max-width:520px;flex-basis:100%}
+.cta-banner .affiliate-note{margin:0 auto 18px}
+.sec-head .kicker,.feat-body .cat,.pcard .ptag{color:#8a5a2b}
+.hero h1 em{color:#96602c}
+.disclaimer{opacity:1;color:rgba(250,246,240,.92)}
+.copyright{opacity:.85}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
 </style>
 </head>
 <body>
@@ -316,6 +362,7 @@
       <a href="#featured">Featured</a>
       <a href="#about">About</a>
     </div>
+    <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav-menu"><span></span><span></span><span></span></button>
     <a href="#reviews" class="nav-cta">Explore Products</a>
   </div>
 </nav>
@@ -418,8 +465,9 @@
           <li><span class="check"><svg viewBox="0 0 24 24"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span> Rich in antioxidants — premium ceremonial-grade matcha</li>
           <li><span class="check"><svg viewBox="0 0 24 24"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></span> Simple, pleasant daily ritual — easy to stick with</li>
         </ul>
+        <p class="affiliate-note"><strong>Affiliate disclosure:</strong> this page contains affiliate links; if you buy through them I may earn a commission at no extra cost to you. Opinions are my own.</p>
         <div class="feat-ctas">
-          <a href="https://nplink.net/w4pyj9eu?subid=github" class="btn-primary" target="_blank" rel="noopener">
+          <a href="https://nplink.net/w4pyj9eu?subid=github" class="btn-primary" target="_blank" rel="sponsored nofollow noopener">
             Visit official site
             <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
@@ -552,9 +600,10 @@
 <section class="section" style="padding-top:0">
   <div class="wrap">
     <div class="cta-banner reveal">
+      <p class="affiliate-note"><strong>Affiliate disclosure:</strong> this page contains affiliate links; if you buy through them I may earn a commission at no extra cost to you. Opinions are my own.</p>
       <h2>Start your wellness journey today</h2>
       <p>Not sure where to begin? Start with my top-rated pick — it's the one I use every single morning.</p>
-      <a href="https://nplink.net/w4pyj9eu?subid=github" class="btn-primary" target="_blank" rel="noopener">
+      <a href="https://nplink.net/w4pyj9eu?subid=github" class="btn-primary" target="_blank" rel="sponsored nofollow noopener">
         Try Matcha Extreme
         <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
@@ -598,6 +647,7 @@
           <li><a href="#featured">Top Pick</a></li>
           <li><a href="#reviews">All Reviews</a></li>
           <li><a href="#about">About Me</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
         </ul>
       </div>
     </div>
@@ -622,5 +672,38 @@
     else{ nav.style.boxShadow='none'; }
   },{passive:true});
 </script>
+
+<script>
+(function(){
+  var t=document.querySelector('.nav-toggle'), nl=document.querySelector('.nav-links');
+  if(!t||!nl) return;
+  nl.id='site-nav-menu';
+  t.addEventListener('click',function(){
+    var open=nl.classList.toggle('open');
+    t.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nl.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){ nl.classList.remove('open'); t.setAttribute('aria-expanded','false'); });
+  });
+})();
+</script>
+
+<script>
+/* Affiliate click tracker. Once your GA4 / Plausible ID is installed (see UPLOAD-GUIDE.md),
+   clicks are sent there; until then they are counted in localStorage for you to review. */
+document.addEventListener('click', function(e){
+  var a = e.target.closest && e.target.closest('a[href*="nplink.net"]');
+  if(!a) return;
+  try{
+    var sub = new URL(a.href).searchParams.get('subid') || 'home';
+    if(window.gtag){ gtag('event','affiliate_click',{event_category:'outbound',event_label:sub,link_url:a.href}); }
+    if(window.plausible){ window.plausible('Affiliate Click',{props:{subid:sub}}); }
+    var arr = JSON.parse(localStorage.getItem('pv_clicks')||'[]');
+    arr.push({subid:sub, url:a.href, ts:new Date().toISOString()});
+    localStorage.setItem('pv_clicks', JSON.stringify(arr.slice(-500)));
+  }catch(err){}
+});
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Pure Vitality","url":"https://yourhealth1.github.io/yourhealth/","publisher":{"@type":"Organization","name":"Pure Vitality","url":"https://yourhealth1.github.io/yourhealth/","logo":{"@type":"ImageObject","url":"https://yourhealth1.github.io/yourhealth/favicon.svg"},"description":"Honest, personally tested reviews of natural wellness supplements."}}</script>
 </body>
 </html>
