@@ -159,3 +159,10 @@ footer ul a:hover{color:var(--gold-soft)}
 .disclaimer{opacity:1;color:rgba(250,246,240,.92)}
 .copyright{opacity:.85}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* New review cards */
+.pcard.m13 .picon{background:linear-gradient(135deg,#c98aa0,#8a4a63)}
+.pcard.m14 .picon{background:linear-gradient(135deg,#9aa6c9,#5e6b9e)}
+.pcard.m15 .picon{background:linear-gradient(135deg,#7ba88a,#2c5440)}
+.pcard.m16 .picon{background:linear-gradient(135deg,#6b7bb8,#3a4680)}
+.pcard.m17 .picon{background:linear-gradient(135deg,#b08a55,#6e4c28)}
